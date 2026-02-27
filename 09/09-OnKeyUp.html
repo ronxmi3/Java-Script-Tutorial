@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>OnKeyUp</title>
+    </head>
+    <body>
+        <input placeholder="what's your name" class="Namer" 
+        onkeyup="
+        let ToUse = document.querySelector('.Namer').value
+        document.querySelector('.Name').innerText = `Hello ${ToUse}`
+        
+        
+        ">
+        <p class="Name"></p>
+    </body>
+</html>

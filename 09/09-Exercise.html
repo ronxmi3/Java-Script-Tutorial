@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<head>
+    <title>Exercises</title>
+</head>
+<body>
+    
+    <button class="A">9a</button>
+    <button class="B" onclick="
+    ChangeSign()
+    
+    ">9b</button>
+
+    <button onclick="
+    Decision('H')
+    
+    ">Heads</button>
+    <button onclick="
+    
+    Decision('T')   
+
+    "> Tails</button>
+    <p class="Decision"></p>
+
+
+    <input placeholder="enter your name" class="Ded"
+  onkeydown="
+    if (event.key === 'Enter') {
+      const Namer = document.querySelector('.Ded').value;
+      document.querySelector('.Name').innerText = `Hello Mr ${Namer}`;
+    }
+  "
+>
+    <p class = "Name"></p>
+    <button onclick="
+    DisplayName()">Submit</button>
+
+    <script>
+        function DisplayName(){
+            let Namer = document.querySelector('.Ded').value; 
+            document.querySelector('.Name').innerText = `Hello Mr ${Namer}` 
+        }
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+    <script>
+        console.log(document.querySelector('.A'))
+        function ChangeSign(){
+            document.querySelector('.B').innerText === '9b'
+            ? document.querySelector('.B').innerText = 'Clicked'
+            : ""
+        }
+        function Decision(HT){
+            HT === 'H' 
+            ? document.querySelector('.Decision').innerText= 'Heads'
+            : document.querySelector('.Decision').innerText= 'Tails'
+        }
+    </script>
+</body>

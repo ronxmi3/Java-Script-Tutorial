@@ -1,0 +1,14 @@
+.TurnedOn{
+    background-color: black;
+    color: white;
+
+}
+.Buttock{
+    transition: 0.5s;
+}
+.Price{
+    margin-top: 15px;
+}
+.message {
+    color: red;
+}

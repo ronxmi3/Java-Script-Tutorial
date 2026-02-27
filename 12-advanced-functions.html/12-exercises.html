@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercises</title>
+</head>
+<body>
+    <script>
+        multiply = (param1,param2) => param1*param2 
+        console.log(multiply(2,3))
+
+        CountPositiveNumbers = ((nums) => {
+            wock = nums.filter((nums)=>{
+                if (nums > 0){
+                    return true;
+                }else {
+                    return false
+                }
+            })
+            console.log(wock.length)
+        })
+        CountPositiveNumbers([-2,3,-5,7,10])
+
+
+
+        addNum = ((array,num)=> {
+            dang = array.map((elem)=>{
+                return (elem + num);
+            })
+            console.log(dang)
+        })
+        addNum([1,2,3],2)
+        addNum([-2,-1,0,99],2)
+
+
+        let removal = 0;
+        function RemoveEggs(foods){
+            NewArray= foods.filter((elemn) => {
+                if (removal <2){
+                    if (elemn === 'egg'){
+                        removal ++
+                        return false;
+                    }else{
+                        return true
+                    }
+                }else {
+                    return true;
+                }
+            })
+            console.log(NewArray);
+        }
+        RemoveEggs(['egg','apple','egg','egg','ham'])
+    </script>
+</body>
+</html>

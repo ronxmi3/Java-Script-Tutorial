@@ -1,0 +1,50 @@
+.js-subscribe-button{
+    border-radius: 4px;
+    border-style: none;
+    background-color: black;
+    color: white;
+    padding: 5px; 
+    height: 35px;
+    width: 95px;
+    transition: all 0.5s  ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.is-subscribed {
+    background-color: red;
+    color: white;
+    height: 35px;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+
+}
+.ButtonDesign{
+    height: 40px;
+    width: 95px;
+    background-color: green;
+    color: white;
+    border-style: none;
+    cursor: pointer;
+    transition: 1.5s all;
+}
+.js-cost-input{
+    height:35px;
+    width: 150px;
+}
+.ButtonDesign:hover{
+    border-style:groove;
+    box-shadow: 10px 10px 10px black;
+}
+.ButtonDesignClick{
+    height: 40px;
+    width: 95px; 
+    color: green;
+    background-color: white;
+    border: 2px solid green;
+}
+.Youtube-Subs{
+    margin-bottom: 50px;
+}

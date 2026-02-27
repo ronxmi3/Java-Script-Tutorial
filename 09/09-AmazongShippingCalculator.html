@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<head>
+    <title>Amazong Shipping Calculator</title>
+</head>
+<body>
+    <p>Amazong Shipping Calc</p>
+    <p>Orders Under $40 = +$10 Shipping</p>
+    <p>Orders Over $40 = FREE shipping</p>
+    <input type="text" class = "OrderAmount"
+    onkeydown=" 
+    if(event.key === 'Enter'){
+        let amount = Number(document.querySelector('.OrderAmount').value)
+        if (amount > 40){
+                document.querySelector('.DisplayingScores').innerHTML=`Free Shipping!`
+            }else {
+                document.querySelector('.DisplayingScores').innerHTML=`The Price will be ${amount + 10}`
+            }
+    }">
+    <button onclick="
+    ShippingPrice()">calculate</button>
+
+
+
+
+    <p class="DisplayingScores"></p>
+    <script>
+        const Price= document.querySelector('.OrderAmount'); 
+        function ShippingPrice(){
+            let value = Price.value 
+            let amount = Number(value); 
+            if (amount > 40){
+                document.querySelector('.DisplayingScores').innerHTML=`Free Shipping!`
+            }else {
+                document.querySelector('.DisplayingScores').innerHTML=`The Price will be ${amount + 10}`
+            }
+        }
+    </script>
+</body>

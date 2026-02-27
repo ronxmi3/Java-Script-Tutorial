@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(25,25,25);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.title{
+    font-size: 30px;
+    font-weight: bold;
+}
+.move-button {
+  background-color: transparent; /* Makes the button background see-through */
+  border: 3px solid white ;                /* Removes the default button border */
+  cursor: pointer;              /* Makes it look clickable */
+  height: 130px;
+  width: 125px;
+  border-radius: 50%;
+
+}
+
+.move-icon {
+  height: 50px;
+
+  /* No background-color needed here, images don't have backgrounds unless 
+     it's part of the actual photo pixels! */
+}
+.MyFirstGrid {
+    display: flex;
+    flex-direction: row;
+    column-gap: 12px;
+    margin-bottom: 45px;
+}
+.TheImageOfTheComputersMove {
+    height: 50px;
+    width: 50px;
+}
+.MaDiv{
+    display: flex;
+    flex-direction: row;
+}
+.ResetDaSco,.AutsPlay{
+    cursor: pointer;
+    height: 40px;
+}

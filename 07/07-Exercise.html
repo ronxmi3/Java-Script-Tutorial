@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Exercise</title>
+    </head>
+    <body>
+        <script>
+            function Greet(Name) {
+                Name === undefined 
+                    ? console.log(`Hello Stranger`) 
+                    : console.log(`Hello ${Name}`);
+            }
+
+            function ConvertToFahrenheit(Celsius) {
+                let Farhenheit = (Celsius * 9 / 5) + 32;
+                return Farhenheit;
+            }
+
+            function ConvertToCelsius(Farhenheit) {
+                let Celsius = (Farhenheit - 32) * 5 / 9;
+                return Celsius;
+            }
+
+            function ConvertTemperature(degrees, unit) {
+                // Fixed function placement below:
+                unit === 'C' 
+                    ? console.log(`The Temperature In FarenHeit is ${ConvertToFahrenheit(degrees)}`) 
+                    : console.log(`The temperature in Celsius is ${ConvertToCelsius(degrees)}`);
+            }
+            function ConvertLength(Length,From,To){
+                From === 'km' && To === 'miles' 
+                ? console.log(`${Length} km is ${Length / 1.6} miles`)
+                : From === 'miles' && To === 'km' 
+                ? console.log (`${Length} miles is ${Length * 1.6} km`)
+                : From === 'ft' && To === 'km'
+                ? console.log(`${Length} is ${Length/3281} kilometers` )
+                : From === 'km' && To === 'ft'
+                ?console.log(`${Length} is ${Length*3281} Feet`)
+                
+                : From === 'miles' && To === 'ft'
+                ? console.log(`${Length} is ${Length*5280} Feet`)
+                : From === 'ft' && To === 'miles'
+                ? console.log (`${Length} is ${Length/5280} Miles` )
+                : console.log('Invalid Units Or No Conversion Needed')
+            }
+
+            ConvertLength(5, 'km', 'ft')
+            ConvertLength(50,'km','km')
+            Greet('Rayyan');
+            ConvertTemperature(86, 'C'); 
+            ConvertTemperature(86, 'F');
+        </script>
+    </body>
+</html>

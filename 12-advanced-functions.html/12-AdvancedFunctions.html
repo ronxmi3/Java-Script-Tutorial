@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<head>
+    <title>Advanced Functions</title>
+</head>
+<body>
+    <script>
+      // function greeting(){
+      //   console.log('hello');
+      // }  
+      // greeting()
+
+      // const num = 2; 
+      // const function1 = function greeting(){
+      //   console.log('hello2');
+      // };
+      // //function inside a function 
+      // console.log(function1)
+      // console.log(typeof function1)
+      // function1()
+      // const function2 = function (){
+      //   console.log('hello3');
+      // }//this is an anonymous function it doesnt require any name; in javascript functions are values and just like any other values you can save it inside of a variable
+      // function2()
+
+      // const object1 = {
+      //   num : 2,
+      //   fun: function greeting(){
+      //     console.log('hello4');
+      //   },
+      // };
+      // object1.fun()
+      // console.log(object1.num)
+
+
+
+      // function display(param){
+      //   console.log(param)
+      // }
+      // display('Hello I am the Display Function')  
+
+
+      // function Run(param){
+      //   param();
+      // }
+      // Run(function(){
+      //   console.log('you must call the parameter of the first function to access this (in this case param)');
+      // });
+      // //functionsa re values ; anything we can do with values we can do with functions
+
+
+
+    //   setTimeout(function(){
+    //     console.log("time out 1");
+    //     console.log("time out 2");
+    //   }, 5000
+    //   ); //this is asynchronous code it wont wait for this timer to finish it'll carry on to the next line
+
+    //   setInterval(function(){
+    //     console.log('interval')
+    //   }, 3000);//it will keep running the function every 300 seconds 
+
+      
+    //   console.log('next line')
+    //   // arrow functions function the same way as regular functions
+    //   const arrowFunction = (param,param2) => {
+    //     console.log('hello');
+    //     return 5;
+    //   }
+    //   const regularfunction = function (param,param2) {
+    //     console.log('hello')
+    //     return 5;
+    //   }
+      
+
+    //   const oneParam =  param => {
+    //     console.log(param+1);
+    //   };
+    //   oneParam(2)
+    //   //one line arrow function
+    //   const oneline = () =>  2+3; 
+    //   console.log(oneline())
+    //   //the entire purpose of arrow function makes it more readable(the code)
+
+
+
+
+      
+    //   //using the for each function 
+    //   const expenses = [
+    //   { name: "Food", amount: 120 },
+    //   { name: "Transport", amount: 40 },
+    //   { name: "Gym", amount: 300 },
+    //   { name: "Coffee", amount: 25 }
+    //   ];
+    //   let totalspending = 0
+    //   function ExpenseCalculation(){
+    //     expenses.forEach(function(dond,indeks){
+    //     console.log(`${dond.name} - ${dond.amount}`)
+    //     totalspending = totalspending + dond.amount 
+        
+    //   })
+    //   console.log(totalspending)
+    // }
+    //   ExpenseCalculation()
+      
+
+
+
+    //learning the filter function ; the filter function makes a completely different array that stores every value that returns true 
+    console.log([1,-3,5 ].filter((value,index)=>{
+      if (value >4){
+        return true;
+      }else {
+        return false;
+      }
+    }));
+
+
+    // map function ; transforms the value in an array to another value based on what you return 
+    console.log([1,1,3].map((value,index)=>{
+      return value + 10;
+    }))
+    </script>
+</body>

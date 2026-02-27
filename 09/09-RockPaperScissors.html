@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors</title>
+</head>
+<body>
+    <h2>Rock Paper Scissors</h2>
+    
+    <!-- Player buttons -->
+    <button onclick="playGame('rock')">Rock</button>
+    <button onclick="playGame('paper')">Paper</button>
+    <button onclick="playGame('scissors')">Scissors</button>
+    <p class="js-score"></p>
+    <button onclick = "ResetScore()">Reset Score</button>
+    <!-- Score display -->
+
+    <script>
+        // Object to store the score
+        let score =JSON.parse(localStorage.getItem('rpsScore')) || {
+            wins: 0,
+            losses: 0,
+            ties: 0
+        };
+
+        // Select the score paragraph
+        const scoreDisplay = document.querySelector('.js-score');
+
+        // Function to randomly pick computer's move
+        function computerPicker() {
+            const randomNumber = Math.random();
+            if (randomNumber < 1/3) return 'rock';
+            if (randomNumber < 2/3) return 'paper';
+            return 'scissors';
+        }
+
+        // Main game function
+        function playGame(playerMove) {
+            const computerMove = computerPicker();
+            let result = '';
+
+            // Determine result
+            if (playerMove === computerMove) {
+                result = "It's a tie!";
+                score.ties++;
+            } else if (
+                (playerMove === 'rock' && computerMove === 'scissors') ||
+                (playerMove === 'scissors' && computerMove === 'paper') ||
+                (playerMove === 'paper' && computerMove === 'rock')
+            ) {
+                result = 'You win!';
+                score.wins++;
+            } else {
+                result = 'The computer won!';
+                score.losses++;
+            }
+
+            // Show the result
+            showResult(computerMove, playerMove, result);
+
+            // Update the score on the page
+            DisplayScore(computerMove,playerMove)
+        }
+
+        // Function to log the result in console
+        function showResult(computerM, yourMove, resultText) {
+            console.log(`${resultText.toUpperCase()} The Computer picked ${computerM} and you picked ${yourMove}.
+You have ${score.wins} wins, ${score.losses} losses, and ${score.ties} ties.`);
+localStorage.setItem('rpsScore',JSON.stringify(score)); 
+        }
+        function ResetScore() {
+            score.wins = 0, 
+            score.losses = 0, 
+            score.ties = 0,
+            localStorage.removeItem('rpsScore')
+            document.querySelector('.js-score').innerHTML=` Scores Have been Reset ! <br>
+            Wins ${score.wins}|| Losses ${score.losses} || Ties ${score.ties}` 
+        }
+        // Function to display score on the page
+        function DisplayScore(computerM, yourMove){
+            document.querySelector('.js-score').innerHTML=`
+            The Computer Picked ${computerM.charAt(0).toUpperCase() + computerM.slice(1)}; <br> 
+            You Picked ; ${yourMove.charAt(0).toUpperCase() + yourMove.slice(1)} <br>  
+            Wins ${score.wins}|| Losses ${score.losses} || Ties ${score.ties}` 
+        }
+
+    </script>
+</body>
+</html>

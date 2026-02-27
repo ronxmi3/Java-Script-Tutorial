@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link href="/11/dist/output.css" rel="stylesheet">
+</head>
+<body class="bg-amber-600">
+    <div>
+    <!-- Title -->
+     <div class="flex justify-center">
+        <p class=" mb-[20px]">The To Do List</p>
+    </div>
+    <input placeholder="To-Do-Name" id="TDL">
+
+    <!-- Date input -->
+    <input id="Date" type="date">
+
+    <!-- Button triggers AddToList function -->
+    <button onclick="AddToList()">Add</button>
+
+    <!-- Container where tasks will be rendered -->
+    <div id="work"></div>
+
+    <!-- Link to JavaScript file -->
+    <script src="todo-list.js"></script>
+    </div>
+</body>
+</html>

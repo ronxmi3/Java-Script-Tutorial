@@ -1,0 +1,15 @@
+.starting-button{
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: box-shadow 0.5s, transform 0.5s;
+} 
+.starting-button:hover {
+    /* Added 'px' to the spread value */
+    box-shadow: 0 0 0 1px black;
+}
+.starting-button:active {
+    box-shadow: none; /* Removes the hover shadow immediately */
+    transform: scale(0.98); /* Optional: makes it look like a real physical press */
+}

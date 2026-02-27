@@ -1,0 +1,40 @@
+.OG{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    width: 150px;
+}
+.PLG { 
+    display: flex;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 25px;
+}
+.Display{
+    margin-bottom: 5px;
+}
+.BottomRow{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    width: 150px;
+    margin-top: 5px;
+}
+.BRG { 
+    display: flex;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 15px;
+}

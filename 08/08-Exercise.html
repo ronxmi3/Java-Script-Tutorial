@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Exercises</title>
+    </head>
+    <body>
+        <script>
+            basketball={
+                name : 'basketball',
+                price : 2095, 
+            }
+            football={
+                name : 'basketball',
+                price : 2095, 
+            }
+            basketball.price = 2095; 
+            console.log(basketball.price)
+            basketball ['delivery-time'] = '3 days'
+            console.log(basketball['delivery-time'])
+            function comparePrice(product1,product2){
+                return product1>product2
+                ? product2
+                : product1
+            }
+            console.log(comparePrice(15,20))
+            
+            function IsSameProduct(Product1,Product2){
+                return ((Product1.name === Product2.name) && (Product1.price === Product2.price))
+                ? true 
+                : false 
+            }
+            console.log((IsSameProduct(basketball,football)))
+
+            //how to turn a string to lowercase
+            let string1= 'hello'
+            console.log(string1.toLowerCase());
+
+            //repeating a string 
+            let text= 'ha';
+            console.log(text.repeat(3))
+        </script>
+    </body>
+</html>
